@@ -1,0 +1,35 @@
+# BLOOD BANK MANAGEMENT SYSTEM
+
+## 1. Project Description
+The Blood Bank Management System is a software application developed using Visual Basic .NET. It is designed to manage blood donors, blood stock, blood expiry dates and hospital blood requests.
+
+## 2. Project Objectives
+- To register and manage blood donors.
+- To monitor blood stock according to blood groups.
+- To track blood collection and expiry dates.
+- To manage hospital blood requests.
+- To improve the accuracy and efficiency of blood bank operations.
+
+## 3. Main System Modules
+1. Login and User Management
+2. Donor Management
+3. Blood Stock Management
+4. Blood Expiry Management
+5. Hospital Management
+6. Hospital Blood Requests
+
+## 4. Technologies
+- Programming Language: Visual Basic .NET
+- Development Environment: Microsoft Visual Studio
+- Version Control: GitHub
+- Database: To be determined during development.
+
+## 5. Project Type
+Group Project
+
+## 6. Current Development Phase
+Phase One: Project setup and variable documentation.
+
+## 7. Repository Contents
+- README.md – Project description and documentation.
+- variables.txt – Variable names, data types and explanations.
