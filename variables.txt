@@ -1,0 +1,214 @@
+
+BLOOD BANK MANAGEMENT SYSTEM
+PHASE ONE: VARIABLE DOCUMENTATION
+
+Programming Language: Visual Basic .NET
+
+NAMING CONVENTION:
+- Variables use camelCase.
+- Variable names should be descriptive.
+- Each variable should have an appropriate data type.
+- Each variable has a comment explaining the choice of data type.
+
+==================================================
+1. LOGIN AND USER MANAGEMENT VARIABLES
+==================================================
+
+userId As Integer
+' Integer is used because the user ID is a whole number
+' used to uniquely identify each system user.
+
+username As String
+' String is used because usernames contain letters,
+' numbers and sometimes special characters.
+
+password As String
+' String is used because passwords contain letters,
+' numbers and special characters. This is for temporary
+' login input only.
+
+passwordHash As String
+' String is used because a hashed password is stored
+' as a sequence of characters.
+
+fullName As String
+' String is used because names contain alphabetic
+' characters and spaces.
+
+userRole As String
+' String is used because roles such as Admin,
+' Receptionist and Manager are text values.
+
+isActive As Boolean
+' Boolean is used because an account is either
+' active (True) or inactive (False).
+
+loginDateTime As Date
+' Date is used because it stores the date and time
+' when a user logs into the system.
+
+
+==================================================
+2. DONOR MANAGEMENT VARIABLES
+==================================================
+
+donorId As Integer
+' Integer is used because the donor ID is a whole
+' number used to identify each donor.
+
+donorName As String
+' String is used because a donor's name contains
+' letters and spaces.
+
+gender As String
+' String is used to store gender descriptions.
+
+dateOfBirth As Date
+' Date is used because the donor's date of birth
+' represents a calendar date.
+
+phoneNumber As String
+' String is used because phone numbers may start
+' with zero or contain a country code (+254).
+' They are identifiers, not numbers for calculations.
+
+emailAddress As String
+' String is used because email addresses contain
+' letters, numbers and special characters.
+
+donorBloodGroup As String
+' String is used because blood groups such as A+,
+' O- and AB+ are text identifiers.
+
+lastDonationDate As Date
+' Date is used because it stores the date of
+' the donor's previous donation.
+
+isEligible As Boolean
+' Boolean is used because a donor is either
+' eligible or not eligible to donate.
+
+
+==================================================
+3. BLOOD STOCK MANAGEMENT VARIABLES
+==================================================
+
+bloodUnitId As Integer
+' Integer is used because each blood unit needs
+' a unique whole-number identification.
+
+bloodDonorId As Integer
+' Integer is used to identify the donor associated
+' with a particular blood unit.
+
+bloodGroup As String
+' String is used because blood groups are
+' alphanumeric labels such as B+ and AB-.
+
+bloodComponent As String
+' String is used because blood components such as
+' Whole Blood, Plasma and Platelets are text values.
+
+quantity As Integer
+' Integer is used because the quantity represents
+' a count of available blood units.
+
+collectionDate As Date
+' Date is used because it records when blood
+' was collected from a donor.
+
+expiryDate As Date
+' Date is used because it records when a blood
+' unit expires.
+
+unitStatus As String
+' String is used to describe the status of a unit,
+' such as Available, Reserved, Issued or Expired.
+
+
+==================================================
+4. BLOOD EXPIRY MANAGEMENT VARIABLES
+==================================================
+
+currentDate As Date
+' Date is used to store the current calendar date
+' for comparison with blood expiry dates.
+
+daysRemaining As Integer
+' Integer is used because the difference between
+' two dates is measured in whole days.
+
+isExpired As Boolean
+' Boolean is used because blood is either expired
+' (True) or not expired (False).
+
+expiryAlert As String
+' String is used to display messages such as
+' Expiring Soon or Expired.
+
+
+==================================================
+5. HOSPITAL MANAGEMENT VARIABLES
+==================================================
+
+hospitalId As Integer
+' Integer is used because each hospital requires
+' a unique whole-number identification.
+
+hospitalName As String
+' String is used because hospital names contain
+' letters and spaces.
+
+hospitalAddress As String
+' String is used because addresses contain text,
+' numbers and special characters.
+
+hospitalPhone As String
+' String is used because telephone numbers may
+' contain leading zeros and country codes.
+
+hospitalEmail As String
+' String is used because email addresses contain
+' text and special characters.
+
+
+==================================================
+6. HOSPITAL BLOOD REQUEST VARIABLES
+==================================================
+
+requestId As Integer
+' Integer is used because each request requires
+' a unique whole-number identification.
+
+requestHospitalId As Integer
+' Integer is used to identify the hospital
+' making the blood request.
+
+requestedBloodGroup As String
+' String is used because blood groups are
+' alphanumeric identifiers.
+
+requestedQuantity As Integer
+' Integer is used because the requested quantity
+' represents a whole number of blood units.
+
+requestDate As Date
+' Date is used because it records when a hospital
+' submits its request.
+
+requestStatus As String
+' String is used to store request statuses such as
+' Pending, Approved, Rejected or Fulfilled.
+
+approvedQuantity As Integer
+' Integer is used because the approved quantity
+' represents a count of blood units.
+
+requestNotes As String
+' String is used because additional request details
+' are written as text.
+
+
+==================================================
+END OF VARIABLE DOCUMENTATION
+==================================================
