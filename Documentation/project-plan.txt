@@ -1,0 +1,38 @@
+BLOOD BANK MANAGEMENT SYSTEM
+PROJECT PLAN – PHASE ONE
+
+1. INTRODUCTION
+The Blood Bank Management System is designed to simplify blood bank operations by managing donors, blood inventory, expiry dates and hospital requests.
+
+2. PROBLEM STATEMENT
+Manual blood bank operations can make it difficult to track blood availability, donor records, expiry dates and hospital requests. The proposed system aims to improve record management and accuracy.
+
+3. PROJECT OBJECTIVES
+- Register and manage blood donors.
+- Maintain blood stock records by blood group.
+- Monitor blood expiry dates.
+- Record and process hospital requests.
+- Improve blood inventory management.
+
+4. SYSTEM MODULES
+- Login and User Management
+- Donor Management
+- Blood Stock Management
+- Expiry Management
+- Hospital Management
+- Hospital Requests
+
+5. PROGRAMMING TECHNOLOGY
+Visual Basic .NET
+
+6. VERSION CONTROL
+GitHub
+
+7. DATABASE
+To be selected during the development stage.
+
+8. DEVELOPMENT APPROACH
+The project will be developed in stages, beginning with planning and variable documentation, followed by interface design, database development, coding, testing and implementation.
+
+9. PROJECT TYPE
+Group Project
