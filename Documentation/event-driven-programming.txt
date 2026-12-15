@@ -1,0 +1,25 @@
+BLOOD BANK MANAGEMENT SYSTEM - EVENT-DRIVEN PROGRAMMING
+Language: Visual Basic .NET / Windows Forms
+
+The application responds to user and system events. Each Windows Forms control has event handlers, and application modules can publish domain events through Events/EventBus.vb.
+
+Examples of UI events:
+- Form.Load: initialize the form and load required data.
+- Button.Click: save donor, record donation, submit request or refresh inventory.
+- TextBox.TextChanged: filter or validate user input.
+- ComboBox.SelectedIndexChanged: filter blood stock by blood group or request status.
+- DataGridView.CellClick: select a record for viewing/editing.
+
+Domain events:
+- DonorRegistered
+- DonationRecorded
+- BloodUnitCreated
+- StockUpdated
+- RequestSubmitted
+- RequestAllocated
+- NotificationCreated
+
+Event flow:
+User action -> Windows Forms event handler -> service validation -> Supabase REST/database operation -> domain event -> relevant module refreshes or notification.
+
+EventBus is an in-process event dispatcher. It is not a replacement for Supabase database triggers or transaction handling.

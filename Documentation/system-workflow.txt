@@ -1,0 +1,15 @@
+SYSTEM WORKFLOW
+
+1. Register donor and validate required details.
+2. Check donor eligibility using the 56-day rule.
+3. Record donation and create corresponding blood unit(s).
+4. Update inventory by blood group and component.
+5. Monitor expiry dates; classify expired, expiring soon and within-date units.
+6. Process hospital request. Allocate eligible units by FEFO (earliest expiry first).
+7. Generate notifications for low stock, expiry and request status changes.
+
+Safety/business rules:
+- Never issue expired, discarded or otherwise ineligible units.
+- FEFO allocation must be atomic to prevent two concurrent requests from reserving the same unit.
+- Blood group alone is not a complete clinical compatibility check. Compatibility and component suitability must follow an approved clinical policy.
+- Stock reservation and request status changes must be committed together.

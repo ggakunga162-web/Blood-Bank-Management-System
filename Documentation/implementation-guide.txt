@@ -1,0 +1,37 @@
+IMPLEMENTATION GUIDE - FOLLOWING THE SUPPLIED PROJECT GUIDE
+
+Project:
+- BloodBankManagementSystem
+- Visual Basic .NET
+- Windows Forms App
+- .NET 8
+- GitHub version control
+- Supabase PostgreSQL backend (not SQLite)
+
+Folders:
+- Database: Supabase connection, setup notes and schema.sql
+- Events: EventBus, DomainEvent and event names
+- Models: Donor, Donation, BloodUnit, Hospital, BloodRequest and Notification
+- Services: business rules and Supabase API calls
+- Repositories: data access wrappers
+- Utilities: 56-day eligibility, FEFO and expiry rules
+- Forms: Login, Dashboard and data viewer screens
+
+Supabase linking:
+1. Open Supabase Dashboard for the existing Blood Bank project.
+2. Copy the Project URL and anon/publishable key from Project Settings > API.
+3. Copy appsettings.example.json to appsettings.json in the application output folder (or configure it to copy to output).
+4. Enter the Project URL and anon/publishable key. Never put a service_role key in a desktop application.
+5. In Supabase SQL Editor, run Database/schema.sql.
+6. Create a user in Supabase Authentication.
+7. Insert a matching profile row for that user's UUID in public.profiles. Set full_name and user_role.
+8. Sign in with that user's email and password.
+
+Important:
+- The project URL is prefilled for the existing project discussed by the team; verify it matches the intended Supabase project before use.
+- The anon/publishable key is intentionally blank. The user must supply it.
+- A desktop app cannot safely contain a Supabase service_role key.
+- RLS is enabled. A user must have an active profile to access operational tables.
+- The SQL script creates an atomic FEFO allocation RPC. It locks and reserves eligible earliest-expiry units and updates the request within one database transaction.
+- The sample application screens are a starter UI. Complete create/update/delete screens, role-specific authorization, full donation-to-unit automation, expiry alert scheduling and end-to-end tests remain implementation tasks.
+- Do not use real patient or donor data until the database policies, compatibility rules, and operational procedures have been reviewed and approved.

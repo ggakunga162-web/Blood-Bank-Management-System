@@ -1,0 +1,33 @@
+BLOOD BANK MANAGEMENT SYSTEM - CONTROL STRUCTURES
+Language: Visual Basic .NET / Windows Forms
+
+1. Sequence: instructions execute in order. Example: capture donor details, validate them, save the record, then show confirmation.
+2. Selection: IF...THEN, IF...THEN...ELSE, ELSEIF and SELECT CASE choose actions based on conditions.
+3. Iteration: FOR...NEXT, FOR EACH, WHILE and DO...LOOP repeat operations such as reviewing blood units and requests.
+
+Examples:
+If String.IsNullOrWhiteSpace(txtDonorName.Text) Then
+    MessageBox.Show("Enter donor name.")
+    Return
+End If
+
+If EligibilityChecker.IsEligible(lastDonationDate, Date.Today) Then
+    ' Continue donation workflow.
+Else
+    MessageBox.Show("At least 56 days must pass between donations.")
+End If
+
+Select Case requestStatus
+    Case "Pending"
+        ' Allow review.
+    Case "Approved"
+        ' Allow allocation/fulfilment workflow.
+    Case "Rejected"
+        ' Display rejection.
+End Select
+
+For Each unit In bloodUnits.OrderBy(Function(x) x.ExpiryDate)
+    ' Check expiry and stock status.
+Next
+
+The 56-day rule is implemented as specified in the supplied guide. Confirm clinical/business eligibility rules with the supervising blood-bank authority before real-world use.
